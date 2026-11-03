@@ -1,0 +1,2 @@
+ipykernel
+pandas-stubs~=2.3.3
