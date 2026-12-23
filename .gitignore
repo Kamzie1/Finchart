@@ -2,3 +2,7 @@
 uv.lock
 tests/data/
 .idea/
+dist/
+build/
+tests/data
+__pycache__/

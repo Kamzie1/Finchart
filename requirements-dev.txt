@@ -1,2 +1,4 @@
 ipykernel
 pandas-stubs~=2.3.3
+pytest
+pyinstaller
